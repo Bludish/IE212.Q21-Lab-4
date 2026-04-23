@@ -1,0 +1,34 @@
+(venv) nguyengiahuy-23520630@zenbook14:~/ie212q21prac/Lab4$ python3 assignment10.py
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/04/23 08:15:48 WARN Utils: Your hostname, zenbook14, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/04/23 08:15:48 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/04/23 08:15:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
++--------------------+------------------+------------+                          
+|           Seller_ID|     Total_Revenue|Total_Orders|
++--------------------+------------------+------------+
+|4869f7a5dfa277a7d...|249640.69999999998|        1132|
+|7c67e1448b00f6e96...|         239536.44|         982|
+|53243585a1d6dc264...|235856.67999999996|         358|
+|4a3ca9315b744ce9f...|235539.95999999985|        1806|
+|fa1c13f2614d7b5c4...|         204084.73|         585|
+|da8622b14eb17ae28...|         185192.32|        1314|
+|7e93a43ef30c4f03f...|         182754.05|         336|
+|1025f0e2d44d7041d...|172860.69000000003|         915|
+|7a67c85e85bb2ce85...|162648.38000000003|        1160|
+|955fee9216a65b617...|160602.68000000005|        1287|
+|6560211a19b47992c...|151265.76999999984|        1854|
+|1f50f920176fa81da...|142104.97999999995|        1404|
+|46dc3b2cc0980fb8e...|         139909.69|         521|
+|a1043bafd471dff53...|         133745.25|         718|
+|cc419e0650a3c5ba7...|129957.40999999989|        1706|
+|620c87c171fb2a6dd...|128909.70999999999|         740|
+|5dceca129747e92ff...|125816.92000000001|         325|
+|7d13fca1522535862...|122261.02000000002|         565|
+|3d871de0142ce09b7...|117347.70999999992|        1080|
+|edb1ef5e36e0c8cd8...|          83189.65|         166|
++--------------------+------------------+------------+
+only showing top 20 rows

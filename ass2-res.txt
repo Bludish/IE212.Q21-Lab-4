@@ -1,0 +1,12 @@
+(venv) nguyengiahuy-23520630@zenbook14:~/ie212q21prac/Lab4$ python3 assignment2.py
+WARNING: Using incubator modules: jdk.incubator.vector
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+26/04/23 08:10:21 WARN Utils: Your hostname, zenbook14, resolves to a loopback address: 127.0.1.1; using 10.255.255.254 instead (on interface lo)
+26/04/23 08:10:21 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+Using Spark's default log4j profile: org/apache/spark/log4j2-defaults.properties
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/04/23 08:10:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Tổng số đơn hàng: 99441
+Số lượng khách hàng: 99441
+Số lượng người bán: 3095
